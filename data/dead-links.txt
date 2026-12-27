@@ -1,99 +1,19 @@
-# generated 2026-12-20T11:53:51.400788+00:00
+# generated 2026-12-27T12:56:18.502633+00:00
 # strict=False
-# alive=7702  dead=95  unknown=544
+# alive=7733  dead=15  unknown=498
 
-[410] https://bitbucket.org/MasterCollector/master-collector/src/master/  (apps-software/Adobe)  -- MasterCollector  -- 
-[NET] https://www.videoder.com/  (apps-software/Android Tools)  -- Videoder  -- [Errno 111] Connection refused
-[404] https://degooglisons-internet.org/en/  (apps-software/Browser Tools)  -- De-google-ify  -- 
-[NET] https://teddit.net/  (apps-software/Browser Tools)  -- teddit  -- [Errno 101] Network is unreachable
-[404] https://betterdiscordlibrary.com/themes  (apps-software/Discord Tools)  -- BetterDiscordLibrary  -- 
-[NET] https://drpcm.t1c.dev/  (apps-software/Discord Tools)  -- DiscordRPCMaker  -- [Errno -2] Name or service not known
-[404] http://www.soulseekqt.net/news/  (apps-software/File Sharing Apps)  -- Soulseek  -- 
-[NET] https://www.bagas31.info/  (apps-software/Software)  -- Bagas31  -- [Errno -2] Name or service not known
-[NET] https://underver.se/  (apps-software/Software)  -- Underver.se  -- [Errno -2] Name or service not known
-[410] https://bitbucket.org/cylonu87/mangadlr/downloads/  (books-reading/Android Manga)  -- MangaDLR  -- 
-[404] https://www.edx.org/course/science-cooking-from-haute-cuisine-to-soft-matte-2  (books-reading/Cooking Sites)  -- 2  -- 
-[NET] https://edoc.pub/  (books-reading/eBooks)  -- edoc  -- [Errno -5] No address associated with hostname
-[404] https://www.springernature.com/gp/librarians/news-events/all-news-articles/industry-news-initiatives/free-access-to-textbooks-for-institutions-affected-by-coronaviru/17855960  (books-reading/eBooks)  -- Springer has released a ton of free textbooks  -- 
-[NET] https://www.nineanime.com/  (books-reading/Manga)  -- NineAnime  -- [Errno 101] Network is unreachable
-[NET] https://www.nineanime.com/category/  (books-reading/Manga Sites)  -- NineAnime  -- [Errno 101] Network is unreachable
-[NET] http://www.ninemanga.com  (books-reading/Manga Sites)  -- NineManga  -- [Errno -3] Temporary failure in name resolution
-[NET] http://excnn.xyz/  (books-reading/Reading)  -- excnn  -- [Errno -2] Name or service not known
-[NET] https://w1.alluc.uno/  (cloud-hosting/DDL Search Engines & Crawlers)  -- Alluc  -- [Errno -2] Name or service not known
-[NET] https://football-live.stream/  (cloud-hosting/Image hosting / Processing)  -- https://football-live.stream/  -- [Errno -2] Name or service not known
-[NET] https://vidstreaming.io/  (cloud-hosting/Image hosting / Processing)  -- vidstreaming  -- [Errno -2] Name or service not known
-[NET] https://cmovies.ac/  (cloud-hosting/Multi Hosts)  -- CMovies  -- [Errno -2] Name or service not known
-[NET] https://flixtor.one/  (cloud-hosting/Multi Hosts)  -- Flixtor  -- [Errno -2] Name or service not known
-[NET] https://drive.a092devs.workers.dev/0:/  (communities-info/Download Sites)  -- a092devs  -- [Errno -3] Temporary failure in name resolution
-[NET] http://dl1.3rver.org/  (communities-info/Download Sites)  -- dl1.3rver  -- [Errno -2] Name or service not known
-[NET] https://steamcracked.co/  (communities-info/Other Languages)  -- Steam Cracked  -- [Errno -2] Name or service not known
-[NET] https://pre.corrupt-net.org/  (communities-info/PreDB sites)  -- pre.corrupt-net  -- [Errno 111] Connection refused
-[NET] https://team-ira.com/  (communities-info/Public Reverse & Cracking Discussion Forums)  -- Team-IRA [TIRA]  -- [Errno 111] Connection refused
-[NET] https://stream.io  (communities-info/Social Media Alternatives)  -- Stream.io  -- [Errno -5] No address associated with hostname
-[NET] https://lab.nstmf.org/  (education-learning/Educational Tools)  -- NSTMF  -- [Errno -2] Name or service not known
-[NET] https://relaxing.world/  (games/Ambient / Relaxation)  -- Relaxing World  -- [Errno -2] Name or service not known
-[NET] http://doomseeker.drdteam.org/  (games/Arcade / Retro)  -- Doomseeker  -- [Errno 101] Network is unreachable
-[NET] https://emulatoronline.com/  (games/Emulation / Roms)  -- Emulator Online  -- [Errno -3] Temporary failure in name resolution
-[404] https://write.as/ress/  (games/PC Games)  -- Blog  -- 
-[NET] https://nxbrew.com/  (games/Rom Archives)  -- 2  -- [Errno -2] Name or service not known
-[410] https://jummbus.bitbucket.io/  (music-audio/Audio Tools)  -- JummBox  -- 
-[NET] https://texttospeech.ca/  (music-audio/Audio Tools)  -- Text To Speech  -- [Errno 111] Connection refused
-[NET] https://audiobookbay.nl/  (music-audio/Audiobooks)  -- AudioBook Bay (ABB)  -- [Errno -2] Name or service not known
-[NET] https://blockchain-dns.info/  (privacy-security/Cloud based DNS Alternatives)  -- Blockchain-DNS.info  -- [Errno 111] Connection refused
-[404] https://alternate-dns.com/index.php  (privacy-security/DNS Adblocking)  -- AlternateDNS  -- 
-[NET] https://simplednscrypt.org/  (privacy-security/DNS Adblocking)  -- Manager  -- [Errno -5] No address associated with hostname
-[NET] https://tahoe-lafs.org/trac/tahoe-lafs  (privacy-security/Privacy Tools)  -- Tahoe-LAFS  -- [Errno 111] Connection refused
-[NET] https://openproxy.space/  (privacy-security/Proxy Sites)  -- Open Proxy Space  -- [Errno -5] No address associated with hostname
-[404] https://www.getoutline.org/  (privacy-security/Self-hosted VPNs)  -- Outline by Alphabet  -- 
-[NET] https://www.nicemoviezion.pro/  (streaming/720p Streaming)  -- MovieZion  -- [Errno -2] Name or service not known
-[NET] https://www.vivatv.io/  (streaming/Android Streaming)  -- VivaTV  -- [Errno -2] Name or service not known
-[NET] https://anidex.info  (streaming/Anime (Hentai pages are NOT allowed!))  -- AniDex  -- [Errno 111] Connection refused
-[NET] https://mangabat.com/  (streaming/Anime (Hentai pages are NOT allowed!))  -- Mangabat  -- [Errno -2] Name or service not known
-[NET] https://www2.series9.io/  (streaming/Anime (Hentai pages are NOT allowed!))  -- Series9  -- [Errno -2] Name or service not known
-[NET] https://anidex.info/  (streaming/Anime Torrent Websites)  -- AniDex  -- [Errno 111] Connection refused
-[NET] https://x265movies.co/  (streaming/H265 Encoded Movies and TV Shows)  -- x265 Movies  -- [Errno -5] No address associated with hostname
-[NET] https://football-live.stream/free-matches-online-6  (streaming/Live TV / Sports)  -- Football Live Stream  -- [Errno -2] Name or service not known
-[404] https://nflbite.tv/  (streaming/Live TV / Sports)  -- Nflbite  -- 
-[NET] http://www.cheeseheadhosting.us/downloads.php?link=discriptive%20videos%20for%20the%20blind%20vault%202  (streaming/Specialty Streaming)  -- 2  -- [Errno -2] Name or service not known
-[NET] http://www.cheeseheadhosting.us/downloads.php?link=discriptive%20movies%20for%20the%20blind%20vault%203%202013%20and%20newer  (streaming/Specialty Streaming)  -- 3  -- [Errno -2] Name or service not known
-[NET] http://www.cheeseheadhosting.us/downloads/Descriptive%20Videos%20For%20The%20Blind/  (streaming/Specialty Streaming)  -- Descriptive Audio of Movies / Shows  -- [Errno -2] Name or service not known
-[NET] https://www.dokonlin.ru/  (streaming/Streaming)  -- Dokonlin.ru  -- [Errno -3] Temporary failure in name resolution
-[NET] https://www1.filmplanet.to/  (streaming/Streaming)  -- FilmPlanet  -- [Errno -2] Name or service not known
-[NET] https://fl1x.com/  (streaming/Streaming)  -- Fl1x  -- [Errno -2] Name or service not known
-[NET] https://kinokong.org/  (streaming/Streaming)  -- kinokong  -- [Errno -3] Temporary failure in name resolution
-[NET] https://liveschauen.com/  (streaming/Streaming)  -- liveschauen  -- [Errno -3] Temporary failure in name resolution
-[NET] https://tvzionapp.live/  (streaming/Streaming Apps)  -- TVZion  -- [Errno -2] Name or service not known
-[NET] https://wvw.drama3s.me/  (tools-utilities/Automation Tools)  -- Drama3s  -- [Errno -2] Name or service not known
-[NET] https://dramacool.so/  (tools-utilities/Automation Tools)  -- DramaCool  -- [Errno -2] Name or service not known
-[NET] https://list.community/  (tools-utilities/Developer Tools)  -- List.community  -- [Errno -2] Name or service not known
-[NET] https://arabseed.cam/  (tools-utilities/Downloading)  -- arabseed  -- [Errno -2] Name or service not known
-[NET] http://www.chilecomparte.cl/  (tools-utilities/Downloading)  -- ChileComparte  -- [Errno -2] Name or service not known
-[NET] https://dl1.3rver.org/  (tools-utilities/Downloading)  -- dl1.3rver  -- [Errno -2] Name or service not known
-[NET] https://dlfars.pw/  (tools-utilities/Downloading)  -- dlfars  -- [Errno -2] Name or service not known
-[NET] https://hd-direct.net/  (tools-utilities/Downloading)  -- hd-direct.net  -- [Errno -2] Name or service not known
-[NET] https://jpddl.com/  (tools-utilities/Downloading)  -- jpddl  -- [Errno 101] Network is unreachable
-[NET] https://karanmovie.org/  (tools-utilities/Downloading)  -- KaranMovie  -- [Errno -2] Name or service not known
-[NET] https://mankan.pw/  (tools-utilities/Downloading)  -- Mankan  -- [Errno -2] Name or service not known
-[NET] https://moviezaddiction.me/  (tools-utilities/Downloading)  -- MoviezAddiction  -- [Errno -2] Name or service not known
-[404] http://www.soulseekqt.net  (tools-utilities/Downloading Apps)  -- Soulseek  -- 
-[404] https://jwallet.github.io/spy-spotify/overview.html  (tools-utilities/Downloading Apps)  -- Spytify  -- 
-[NET] https://project2612.org/index.php  (tools-utilities/Downloading Sites)  -- Project2612  -- [Errno -5] No address associated with hostname
-[NET] https://www.extractmetadata.com/  (tools-utilities/File Tools)  -- ExtractMetadata  -- [Errno -3] Temporary failure in name resolution
-[NET] http://audiobookbay.nl/  (tools-utilities/Font Sites)  -- 2  -- [Errno -2] Name or service not known
-[NET] https://pixels.land/  (tools-utilities/Fun Sites)  -- pixels.land  -- [Errno -2] Name or service not known
-[NET] http://torrenteditor.com/  (tools-utilities/Helpful Sites / Apps)  -- Torrent Editor  -- [Errno 111] Connection refused
-[NET] https://www.danstools.com/  (tools-utilities/Helpful Sites / Tools)  -- Dan's Tools  -- [Errno -2] Name or service not known
-[404] http://www.canonoutsideofauto.ca/play/  (tools-utilities/Image Tools)  -- CanonOutsideOfAuto  -- 
-[NET] https://appsco.pe/  (tools-utilities/Indexes)  -- Appscope  -- [Errno -5] No address associated with hostname
-[404] https://www.electronjs.org/apps  (tools-utilities/Indexes)  -- Electron  -- 
-[NET] https://www.goodsites.tech/  (tools-utilities/Indexes)  -- GoodSites  -- [Errno -2] Name or service not known
-[NET] https://awesomelists.top/  (tools-utilities/Indexes)  -- Search  -- [Errno -2] Name or service not known
-[NET] https://socialwiki.top/  (tools-utilities/Indexes)  -- SocialWiki  -- [Errno -2] Name or service not known
-[NET] http://bugmenot.com/  (tools-utilities/Internet Tools)  -- BugMeNot  -- [Errno -3] Temporary failure in name resolution
-[NET] https://libreplanet.org/wiki/Remote_Communication  (tools-utilities/Internet Tools)  -- Remote Communication  -- [Errno 101] Network is unreachable
-[NET] https://peekier.com/  (tools-utilities/Search Engines)  -- peekier  -- [Errno -5] No address associated with hostname
-[NET] https://www.gnu.org/software/parallel/  (tools-utilities/System Tools)  -- GNU Parallelel  -- [Errno 101] Network is unreachable
-[NET] https://torrents-local.xyz/  (trackers/Semi-Private Trackers)  -- torrents-local.xyz  -- [Errno 111] Connection refused
-[NET] https://www.game3rb.com/  (trackers/Torrent Games)  -- Game3rb  -- [Errno -2] Name or service not known
-[NET] http://www.filebase.ws/  (trackers/Torrenting)  -- FileBase  -- [Errno -2] Name or service not known
-[NET] https://trace.corrupt-net.org/live.php  (trackers/Torrenting)  -- Live Tracer  -- [Errno 111] Connection refused
+[NET] https://yzyveojj6tqzqwe5muzglg-on.drv.tw/KVA/ReadMe36.html  (apps-software/Microsoft Windows Activation (KMS/KMS38/HWID))  -- KMS Activator  -- [Errno -2] Name or service not known
+[NET] https://epdf.pub/  (books-reading/College Textbooks)  -- epdf  -- [Errno -5] No address associated with hostname
+[NET] https://doku.pub/  (books-reading/Documents / Articles)  -- DOKU.PUB  -- [Errno -2] Name or service not known
+[NET] https://dokumen.pub/  (books-reading/Reading)  -- Dokumen  -- [Errno -2] Name or service not known
+[NET] https://www13.gomoviesfree.page/  (cloud-hosting/Multi Hosts)  -- GoMoviesFree  -- [Errno -2] Name or service not known
+[NET] https://freshwap.cc/  (communities-info/Download Sites)  -- 2  -- [Errno -2] Name or service not known
+[NET] https://my-craft.org/en/  (communities-info/Other Languages)  -- MyCraft  -- [Errno -2] Name or service not known
+[NET] https://www.animes.so  (streaming/Anime (Hentai pages are NOT allowed!))  -- Animes.so  -- [Errno -2] Name or service not known
+[404] http://crackstreams.com/  (streaming/Sports Streaming (MMA, MMO, NBA, Football etc.))  -- Crackstreams  -- 
+[NET] https://subtitleshub.net/  (streaming/Subtitles)  -- SubtitlesHub  -- [Errno -2] Name or service not known
+[NET] https://www.animes.so/  (tools-utilities/Downloading)  -- Animes.so  -- [Errno -2] Name or service not known
+[NET] https://intmusic.net/  (tools-utilities/Downloading Sites)  -- IntMusic  -- [Errno -5] No address associated with hostname
+[NET] https://www.harmari.com/search/unified/  (tools-utilities/File Tools)  -- https://www.harmari.com/search/unified/  -- [Errno 111] Connection refused
+[NET] https://git.nuegia.net/webbrowser.git/  (tools-utilities/Internet Tools)  -- webbrowser.git  -- [Errno 101] Network is unreachable
+[NET] https://ftuapps.dev/  (trackers/Torrent Sites)  -- FTUApps  -- [Errno -2] Name or service not known
