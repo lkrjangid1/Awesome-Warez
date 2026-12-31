@@ -29610,6 +29610,16 @@
     {
       "category": "games",
       "subcategory": "Arcade / Retro",
+      "title": "Retro Games Lib",
+      "url": "https://retrogameslib.com/",
+      "description": "Browser Emulator",
+      "id": "gam-0692",
+      "last_checked": "2026-12-27",
+      "last_status": "alive"
+    },
+    {
+      "category": "games",
+      "subcategory": "Arcade / Retro",
       "title": "RetroGames",
       "url": "https://www.retrogames.cz/",
       "description": "Browser Emulator",
